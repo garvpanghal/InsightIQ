@@ -1,0 +1,34 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# InsightIQ runtime storage / uploaded datasets
+backend/storage/raw/*
+backend/storage/cleaned/*
+!backend/storage/raw/.gitkeep
+!backend/storage/cleaned/.gitkeep
+
+# TypeScript / tooling
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

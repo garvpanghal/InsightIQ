@@ -1,0 +1,19 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+pandas==2.2.3
+numpy==2.1.2
+openpyxl==3.1.5
+plotly==5.24.1
+sqlalchemy==2.0.35
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+aiofiles==24.1.0
+
+# AI provider layer (see app/services/ai/README.md) — Gemini is the default,
+# free-tier provider. OpenAI/Anthropic SDKs are NOT installed by default;
+# install them only if you switch AI_PROVIDER to "openai" or "anthropic".
+# Pinned to the 1.x line: google-genai>=2.0 requires pydantic>=2.12.5, which
+# conflicts with this project's existing pydantic==2.9.2 pin.
+google-genai==1.40.0
